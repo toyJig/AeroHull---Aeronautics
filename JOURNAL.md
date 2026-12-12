@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmv4qt2is0f2m01n0wswrgg00)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> An enclosure for the PCB I deigned week 1
+> An enclosure for the PCB I deigned week 1. This build is designed to be as aerodynamic as possible, as such it is designed after the shape of a football. It also need empty space to make it as heavy as possible, while small enough to fit inside the body of a competitive plane. It needs to survive a drop test and also have wire input from an external receiver from the fuselage.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
