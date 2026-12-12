@@ -12,7 +12,9 @@ Everything is put together with simple long m5 screws, with the LED hot glued to
 | Printer Filament | Filament roll cost for printing at my school. Full roll cost as I'm declining funding. | 1 | Best Buy | $11.99 | $11.99 | [Best Buy](https://bestbuy.com) |
 | Screws | Screwing the parts together. | 1 | Best Buy | $9.81 | $9.81 | [Best Buy](https://bestbuy.com) |
 
-[OnShape Link here!] (https://cad.onshape.com/documents/114c6d278dd1f01819bb6816/w/9fdf7f30bb5168bd9d5b0420/e/64acbababa79c8dcb20a2655?renderMode=0&uiState=6b1d16eada0e9cfb042e71dd) Unfortunately I made the files on an OnShape enterprise account and the i'm unable to share the original OnShape file outside the organization, and the parts don't have the step by step histories due to exporting. However, it is shown how the parts are assembled in the assembly.
+[OnShape Link here!](https://cad.onshape.com/documents/114c6d278dd1f01819bb6816/w/9fdf7f30bb5168bd9d5b0420/e/64acbababa79c8dcb20a2655?renderMode=0&uiState=6b1d16eada0e9cfb042e71dd) 
+
+Unfortunately I made the files on an OnShape enterprise account and the i'm unable to share the original OnShape file outside the organization, and the parts don't have the step by step histories due to exporting. However, it is shown how the parts are assembled in the assembly.
 
 <img width="603" height="408" alt="image" src="https://github.com/user-attachments/assets/d21c2de7-62b1-4a4b-9a75-073c39fc001a" />
 
