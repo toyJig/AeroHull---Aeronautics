@@ -1,4 +1,4 @@
-A hull for the PCB I designed in week 1 of half life of hack club. 
+A hull for the PCB I designed in week 1 of half life - hack club located [here](https://github.com/toyJig/AeroBlinker). 
 
 This build is designed to be as aerodynamic as possible. As such it is designed after the shape of a football. It also need empty space to make it as heavy as possible, while small enough to fit inside the body of a competitive RC plane. It needs to survive a drop test and also have wire input from an external receiver from the fuselage.
 
